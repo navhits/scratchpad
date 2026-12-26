@@ -1,3 +1,3 @@
 # Auth topic
 
-Variant C
+Variant E (conflict proof)
