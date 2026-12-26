@@ -1,0 +1,3 @@
+# Auth topic
+
+Variant D
