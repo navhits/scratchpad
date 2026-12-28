@@ -1,0 +1,18 @@
+[bubble]
+schema = 1
+
+[template]
+source = "/private/tmp/spk06/doc01-work/template"
+commit = "4f4b25ff2852669f347748cbf8ad7a63ff13c584"
+
+[workflow]
+land = "pr"
+transcripts = "on-demand"
+
+[budgets]
+session_summary_bytes = 4096
+tool_output_inline_bytes = 16384
+raw_session_cap_bytes = 1048576
+
+[checks]
+commands = []

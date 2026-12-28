@@ -1,0 +1,27 @@
+schema = 1
+
+[[vendored]]
+commit = "4f4b25ff2852669f347748cbf8ad7a63ff13c584"
+into = "."
+kind = "template"
+source = "/private/tmp/spk06/doc01-work/template"
+template = "smoke-starter@0.1.0"
+
+[[vendored.files]]
+path = "AGENTS.md"
+sha256 = "sha256:a7a33fb343d514a835d94c85c77dc8cfe9c9f29f207e5a218fe8a4f73bd74b31"
+
+[[vendored.files]]
+path = "README.md"
+sha256 = "sha256:40884d34060860804adf36aa46a0dfe3ef487afd4dfca7704d9f28fcb358114b"
+
+[[vendored.files]]
+path = "bubble.toml"
+sha256 = "sha256:c1a2ad74d554e7c354d40da4d841c27e6605d6d2e7d5ae92eadc5159a3a2504d"
+
+[[vendored.files]]
+path = "bubble/memory/index.md"
+sha256 = "sha256:a2ef9f83395881bca04f5182ddceb4c65ec43b04560531c878b405558b55a2b4"
+
+[vendored.variables]
+project_name = "smoke-app"
